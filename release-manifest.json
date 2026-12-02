@@ -96,31 +96,31 @@
       "stable": {
         "artifacts": {
           "linux-amd64": {
-            "sha256": "62a66606179fd3de473ab764001859e2ec0b3b1feb084989653b5606bd74e3ed",
-            "url": "https://install.tripleclabs.de/steiger/1.2.5/steiger-1.2.5-linux-amd64.tar.gz"
+            "sha256": "024188829617b28ea647105cdad3bc06c8f15928a2c9508af6fe38e6691f7c9f",
+            "url": "https://install.tripleclabs.de/steiger/1.4.0/steiger-1.4.0-linux-amd64.tar.gz"
           },
           "linux-arm64": {
-            "sha256": "34aef32cf3ad42147a3950fd2a82138ad4eac18c30d3df3deab599225e3c8da8",
-            "url": "https://install.tripleclabs.de/steiger/1.2.5/steiger-1.2.5-linux-arm64.tar.gz"
+            "sha256": "91c21a52070bbcd6811e35f7a88bd9bbe48074704165db2f89a91e1edfeb634b",
+            "url": "https://install.tripleclabs.de/steiger/1.4.0/steiger-1.4.0-linux-arm64.tar.gz"
           },
           "windows-msi": {
-            "sha256": "274bb10dfba419021a73080029a5ebcb30bde8008c06f9253b0ab6fdec52715d",
-            "url": "https://install.tripleclabs.de/steiger/1.2.5/SteigerAgent-1.2.5-x64.msi"
+            "sha256": "2dbdca008a7ab25131d9ff5283206f6abb26ff970422d1825159af14b4302569",
+            "url": "https://install.tripleclabs.de/steiger/1.4.0/SteigerAgent-1.4.0-x64.msi"
           }
         },
-        "base_url": "https://install.tripleclabs.de/steiger/1.2.5",
-        "checksums_url": "https://install.tripleclabs.de/steiger/1.2.5/checksums.txt",
-        "commit": "7a1978ce4cec4b369d6270ab0cabf058bf6f72a5",
+        "base_url": "https://install.tripleclabs.de/steiger/1.4.0",
+        "checksums_url": "https://install.tripleclabs.de/steiger/1.4.0/checksums.txt",
+        "commit": "d69a70922f57cee5a019066df824d5ba9ffdeaa0",
         "deb_revision": 1,
         "packages": {
-          "steiger_1.2.5-1_amd64.deb": "eef379f5f356b28b816cea616e3e571803b0dbdfa3c5183c024761694a1617ee",
-          "steiger_1.2.5-1_arm64.deb": "a4a91b9bcf32a687c370fad94a6ed02211fbb779c9d6e5f401c1357c3c541ef3"
+          "steiger_1.4.0-1_amd64.deb": "a546f47fa371ef3f440ad17735d64d841e4f0406b2136b8b93a06fc49f76eefb",
+          "steiger_1.4.0-1_arm64.deb": "5c0b4f99ca844d68cea59832f7bccf567bb41541e197080c99647ca74bb12834"
         },
-        "version": "1.2.5"
+        "version": "1.4.0"
       }
     }
   },
   "repository": "https://install.tripleclabs.de/apt/",
   "schema": 1,
-  "updated": "2026-11-20"
+  "updated": "2026-12-02"
 }
