@@ -96,27 +96,27 @@
       "stable": {
         "artifacts": {
           "linux-amd64": {
-            "sha256": "024188829617b28ea647105cdad3bc06c8f15928a2c9508af6fe38e6691f7c9f",
-            "url": "https://install.tripleclabs.de/steiger/1.4.0/steiger-1.4.0-linux-amd64.tar.gz"
+            "sha256": "e80d0c700d714b0ca9c96faa7f6328a0bd2231224ab28de7de1ce46cd4d9f3d0",
+            "url": "https://install.tripleclabs.de/steiger/1.4.1/steiger-1.4.1-linux-amd64.tar.gz"
           },
           "linux-arm64": {
-            "sha256": "91c21a52070bbcd6811e35f7a88bd9bbe48074704165db2f89a91e1edfeb634b",
-            "url": "https://install.tripleclabs.de/steiger/1.4.0/steiger-1.4.0-linux-arm64.tar.gz"
+            "sha256": "294179de6598ad01ad181488a7fd20f6e4a5e371f928e1ff771aa56730dc7fee",
+            "url": "https://install.tripleclabs.de/steiger/1.4.1/steiger-1.4.1-linux-arm64.tar.gz"
           },
           "windows-msi": {
-            "sha256": "2dbdca008a7ab25131d9ff5283206f6abb26ff970422d1825159af14b4302569",
-            "url": "https://install.tripleclabs.de/steiger/1.4.0/SteigerAgent-1.4.0-x64.msi"
+            "sha256": "268a16ca06aae97942373fef81ea6176290e402b8e4c28ec248325df67b85edd",
+            "url": "https://install.tripleclabs.de/steiger/1.4.1/SteigerAgent-1.4.1-x64.msi"
           }
         },
-        "base_url": "https://install.tripleclabs.de/steiger/1.4.0",
-        "checksums_url": "https://install.tripleclabs.de/steiger/1.4.0/checksums.txt",
-        "commit": "d69a70922f57cee5a019066df824d5ba9ffdeaa0",
+        "base_url": "https://install.tripleclabs.de/steiger/1.4.1",
+        "checksums_url": "https://install.tripleclabs.de/steiger/1.4.1/checksums.txt",
+        "commit": "0c4c4756f318508470539f55bee58e3223886204",
         "deb_revision": 1,
         "packages": {
-          "steiger_1.4.0-1_amd64.deb": "a546f47fa371ef3f440ad17735d64d841e4f0406b2136b8b93a06fc49f76eefb",
-          "steiger_1.4.0-1_arm64.deb": "5c0b4f99ca844d68cea59832f7bccf567bb41541e197080c99647ca74bb12834"
+          "steiger_1.4.1-1_amd64.deb": "e67afe8ffac4a9c46e552abe4add41c08fde75ef1cdecc10fa22ef6d0469d708",
+          "steiger_1.4.1-1_arm64.deb": "1f385331869f5d74accaefaf29dfd265b7a3942e61fc15cc5daad95f0d8a7f4a"
         },
-        "version": "1.4.0"
+        "version": "1.4.1"
       }
     }
   },
