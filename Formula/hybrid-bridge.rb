@@ -1,18 +1,18 @@
 class HybridBridge < Formula
   desc "CoCoCo on-premise integration bridge"
   homepage "https://github.com/tripleclabs/hybrid-bridge"
-  version "2.3.1"
+  version "2.4.0"
   license :cannot_represent
 
   depends_on :macos
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://install.tripleclabs.de/controller/v2.3.1/hybrid-bridge-darwin-arm64"
-      sha256 "b8bc1f4fdedc0d43d5c893baf7602f71c8b41a0b2b76020fb1157f2a712b9038"
+      url "https://install.tripleclabs.de/controller/v2.4.0/hybrid-bridge-darwin-arm64"
+      sha256 "f65417f8e49f4ef3cb0ea555572e468a004d80999985b1f32a322210b5398780"
     else
-      url "https://install.tripleclabs.de/controller/v2.3.1/hybrid-bridge-darwin-amd64"
-      sha256 "07c6fa480b33b5822f16987ee2af3588de679a2da04853bcf8ae679b35be879a"
+      url "https://install.tripleclabs.de/controller/v2.4.0/hybrid-bridge-darwin-amd64"
+      sha256 "25fae3708d93a9358a6c00c0c64af3b9dd16dd11705849199bc4b1087228e79c"
     end
   end
 

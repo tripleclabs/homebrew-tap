@@ -61,35 +61,35 @@
       "stable": {
         "artifacts": {
           "darwin-amd64": {
-            "sha256": "07c6fa480b33b5822f16987ee2af3588de679a2da04853bcf8ae679b35be879a",
-            "url": "https://install.tripleclabs.de/controller/v2.3.1/hybrid-bridge-darwin-amd64"
+            "sha256": "25fae3708d93a9358a6c00c0c64af3b9dd16dd11705849199bc4b1087228e79c",
+            "url": "https://install.tripleclabs.de/controller/v2.4.0/hybrid-bridge-darwin-amd64"
           },
           "darwin-arm64": {
-            "sha256": "b8bc1f4fdedc0d43d5c893baf7602f71c8b41a0b2b76020fb1157f2a712b9038",
-            "url": "https://install.tripleclabs.de/controller/v2.3.1/hybrid-bridge-darwin-arm64"
+            "sha256": "f65417f8e49f4ef3cb0ea555572e468a004d80999985b1f32a322210b5398780",
+            "url": "https://install.tripleclabs.de/controller/v2.4.0/hybrid-bridge-darwin-arm64"
           },
           "linux-amd64": {
-            "sha256": "628b9ed4b8cf49253bca5ef07d88798e0fa0c0ba15e992118814c001b4299cc0",
-            "url": "https://install.tripleclabs.de/controller/v2.3.1/hybrid-bridge-linux-amd64"
+            "sha256": "049b2ee3fa965e298b7a73e246f0fae72549ccb228286905c0e4c635d9140e38",
+            "url": "https://install.tripleclabs.de/controller/v2.4.0/hybrid-bridge-linux-amd64"
           },
           "linux-arm64": {
-            "sha256": "53d3c40c78dedbcdb3a9c97f2341c2f5035077b577e46b91684cffef3c9c6ed2",
-            "url": "https://install.tripleclabs.de/controller/v2.3.1/hybrid-bridge-linux-arm64"
+            "sha256": "b4e7feca04cf2760fc0d118062cd75f177622542a3c36d90507e98dc48d1ad8a",
+            "url": "https://install.tripleclabs.de/controller/v2.4.0/hybrid-bridge-linux-arm64"
           },
           "windows-msi": {
-            "sha256": "63f62710576052114924cc8347411aaa8154c8f6c6e1e1dfdb72b378d1000860",
-            "url": "https://install.tripleclabs.de/controller/v2.3.1/HybridBridge-2.3.1-x64.msi"
+            "sha256": "502b1d46473164f3b9e5ba4b9385dd0d88ef01721e1ede79a4be0523a6e609db",
+            "url": "https://install.tripleclabs.de/controller/v2.4.0/HybridBridge-2.4.0-x64.msi"
           }
         },
-        "base_url": "https://install.tripleclabs.de/controller/v2.3.1",
-        "checksums_url": "https://install.tripleclabs.de/controller/v2.3.1/checksums.txt",
-        "commit": "bd0760ba7edaf6fe453878606f469c2eb6eae99b",
+        "base_url": "https://install.tripleclabs.de/controller/v2.4.0",
+        "checksums_url": "https://install.tripleclabs.de/controller/v2.4.0/checksums.txt",
+        "commit": "ac59382857853ad3e5705a33a1579c63ae453ebc",
         "deb_revision": 1,
         "packages": {
-          "hybrid-bridge_2.3.1-1_amd64.deb": "64a764070645bb19fa92c6850f27ae4ff800bb023b54f2bea90a66ee200ce409",
-          "hybrid-bridge_2.3.1-1_arm64.deb": "10f6badd2ee7e225bf900e3f24891047a1f7919c19c8a3a71330c4e52899c3c8"
+          "hybrid-bridge_2.4.0-1_amd64.deb": "6e75cfb22945253596945d9423d1ac05c6acf03c73460d3ea159e5896a722940",
+          "hybrid-bridge_2.4.0-1_arm64.deb": "ec056bca94e088a079210107c4808602c5cdfa7db52ddb05921aa1840cb5c7da"
         },
-        "version": "2.3.1"
+        "version": "2.4.0"
       }
     },
     "steiger": {
